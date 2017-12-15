@@ -4,6 +4,7 @@
 ### [Windows/Linux/OSX](Using-XAMPP-(Windows,-Linux,-OSX))
 ### [Docker](Using-Docker)
 ### [Raspberry Pi](Using-Raspberry-Pi)
+# [Setup](Setup)
 # [Feature Overview](Feature-Overview)
 
 
