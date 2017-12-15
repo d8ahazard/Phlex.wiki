@@ -1,8 +1,9 @@
 # [Introduction](Introduction)
+### [Important Notes](Important-Notes)
 # [Installation](Installation)
+### [Windows/Linux/OSX](Using-XAMPP-(Windows,-Linux,-OSX))
 ### [Docker](Using-Docker)
 ### [Raspberry Pi](Using-Raspberry-Pi)
-### [Windows/Linux/OSX](Using-XAMPP-(Windows,-Linux,-OSX))
 # [Feature Overview](Feature-Overview)
 
 
