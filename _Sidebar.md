@@ -1,5 +1,5 @@
-# [Introduction] (Introduction)
-# [Installation] (Installation-(Main))
+# [Introduction](Introduction)
+# [Installation](Installation)
 ## [Using Docker](Using-Docker)
 ## [Using Raspberry Pi](Using-Raspberry-Pi)
 ## [Using XAMPP](Using-XAMPP)
