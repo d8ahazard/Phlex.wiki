@@ -10,4 +10,4 @@ There are many ways you can install Phlex, here are a few options.
 ### [Using XAMPP](Using-XAMPP)
 
 
-### [Using Raspberry Pi](Using Raspberry Pi)
+### [Using Raspberry Pi](Using-Raspberry-Pi)
