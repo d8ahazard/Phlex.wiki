@@ -6,6 +6,10 @@
 ### [Raspberry Pi](Using-Raspberry-Pi)
 # [Setup](Setup)
 ### [Networking (Talking To The Outside World)](Talking-To-The-Outside-World)
+### [Phlex Settings](Phlex-Settings)
+### [Plex Settings (Not to be confused with Phlex Settings)](Plex-Settings)
+### [Fetchers](Fetchers)
+### [Logs](Logs)
 # [Feature Overview](Feature-Overview)
 
 
