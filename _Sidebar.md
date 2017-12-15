@@ -10,6 +10,7 @@
 ## Setup
 #### [Phlex Settings](Phlex-Settings)
 #### [Plex Settings (Not to be confused with Phlex Settings)](Plex-Settings)
+#### [Devices](Static Devices)
 #### [Fetchers](Fetchers)
 #### [Logs](Logs)
 ## [Feature Overview](Feature-Overview)
