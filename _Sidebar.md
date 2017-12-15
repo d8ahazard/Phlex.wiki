@@ -1,8 +1,8 @@
 # [Introduction](Introduction)
 # [Installation](Installation)
-## [Using Docker](Using-Docker)
-## [Using Raspberry Pi](Using-Raspberry-Pi)
-## [Using XAMPP](Using-XAMPP)
+### [Using Docker](Using-Docker)
+### [Using Raspberry Pi](Using-Raspberry-Pi)
+### [Using XAMPP](Using-XAMPP)
 # [Feature Overview](Feature-Overview)
 
 
