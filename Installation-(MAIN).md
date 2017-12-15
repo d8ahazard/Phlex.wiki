@@ -4,7 +4,7 @@
 
 There are many ways you can install Phlex, here are a few options.
 
-### Using Docker
+### [Using Docker](Using-Docker)
 
 
 ### Using XAMPP
