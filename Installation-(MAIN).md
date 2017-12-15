@@ -7,7 +7,7 @@ There are many ways you can install Phlex, here are a few options.
 ### [Using Docker](Using-Docker)
 
 
-### Using XAMPP
+### [Using XAMPP](Using-XAMPP)
 
 
-### Using a Raspberry Pi
+### [Using Raspberry Pi](Using Raspberry Pi)
