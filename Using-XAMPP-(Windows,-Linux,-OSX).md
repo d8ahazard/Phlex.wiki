@@ -3,7 +3,9 @@
 XAMPP is a free, cross-platform web server package, and can be found here: 
 
 [Windows](https://www.apachefriends.org/xampp-files/7.1.12/xampp-win32-7.1.12-0-VC14-installer.exe)
+
 [Linux](https://www.apachefriends.org/xampp-files/7.1.12/xampp-linux-x64-7.1.12-0-installer.run)
+
 [OSX](https://www.apachefriends.org/xampp-files/7.1.12/xampp-osx-7.1.12-0-vm.dmg)
 
 When installing XAMPP, we only require the PHP and Apache features.  You can uncheck the rest of the options in installation if you have no need for them:
