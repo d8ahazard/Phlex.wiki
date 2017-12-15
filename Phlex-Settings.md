@@ -61,3 +61,16 @@ You will not see this section if Phlex was not installed using git.  Y'know, bec
 
 Self-explanatory. If enabled, Phlex will auto-update itself.
 
+
+## Webhooks
+
+When Phlex does a thing, do another thing.
+
+### Separate URLs
+When disabled, all webhook events will be sent to the same URL.  When enabled, you will be able to specify a separate URL for each event.
+
+### Playback, Stop, Pause, Fetch
+Enable each of these to send a webhook on that event.
+
+### Custom
+Specify a custom trigger phrase. "Ok Google, Ask Flex TV to make the popcorn."
