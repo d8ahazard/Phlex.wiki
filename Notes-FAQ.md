@@ -1,4 +1,4 @@
-# NOTES:
+# NOTES/FAQ:
 
 ### Config.ini.php
 Your config.ini.php file is **very important**. _Do not delete this file once you've got Phlex set up_. If you're not updating via git, be sure to keep a backup of this file when extracting new files. Removing this will break account linking for Assistant/IFTTT/Alexa, and you'll need to re-link your account before it will work again.
