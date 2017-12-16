@@ -1,6 +1,6 @@
 ## Introduction
 #### [Meet Phlex](Introduction)
-#### [Important Notes](Important-Notes)
+#### [Notes/FAQ](Notes-FAQ)
 ## Installation
 #### [Windows/Linux/OSX](Using-XAMPP-(Windows,-Linux,-OSX))
 #### [Docker](Using-Docker)
