@@ -21,4 +21,4 @@ and change it to (delete the semicolon):
 Once saved, restart your webserver, and bask in the joy that is php-sockets.
 
 ### I can't link my server!!!
-Please refer to the [Networking Guide]() for more information.
+Please refer to the [Networking Guide](Talking-To-The-Outside-World) for more information.
