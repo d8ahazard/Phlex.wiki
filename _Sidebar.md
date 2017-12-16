@@ -7,7 +7,15 @@
 #### [Raspberry Pi](Using-Raspberry-Pi)
 ## Post-installation
 ### [Networking (Talking To The Outside World)](Talking-To-The-Outside-World)
-## Setup
+## Integrations
+### [IFTTT](IFTTT)
+### [Actions on Google](Actions-On-Google)
+### [Alexa](Alexa)
+### [Couchpotato](Couchpotato)
+### [Radarr](Radarr)
+### [Sickbeard/Sickrage](Sickbeard/Sickrage)
+### [Sonarr](Sonarr)
+## Phlex Settings
 #### [Phlex Settings](Phlex-Settings)
 #### [Plex Settings (Not to be confused with Phlex Settings)](Plex-Settings)
 #### [Devices](Static-Devices)
