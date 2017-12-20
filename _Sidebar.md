@@ -2,6 +2,7 @@
 #### [Meet Phlex](Introduction)
 #### [Notes/FAQ](Notes-FAQ)
 #### [Show Your Support](Support-Phlex)
+#### [Asking For Help](Phlex-Support)
 ## Installation
 #### [Windows/Linux/OSX](Using-XAMPP-(Windows,-Linux,-OSX))
 #### [Docker](Using-Docker)
