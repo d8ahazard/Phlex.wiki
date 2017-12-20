@@ -8,11 +8,15 @@ This is from over 350 commits spanning over a year. Or, in short...a buttload of
 
 So, how can you help out?
 
-There are two ways.
+There are two ways:
+
+### Patreon:
 
 One, you can check out my [Patreon Account](https://www.patreon.com/digitalhigh), consider adding yourself to the list of regular supporters for Phlex. There is no minimum amount required, and you can cancel at any time. Plus, there are some pretty neat perks to be had with some donation levels.
 
-Two, if you just want to buy me a beer or toss me a few extra bucks - I've got a dedicated Paypal account for project donations:
+### Paypal:
+
+If you just want to buy me a beer or toss me a few extra bucks - I've got a dedicated Paypal account for project donations:
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JFPDAVB2WBJEC
 )
