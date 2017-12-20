@@ -14,9 +14,10 @@ There are two ways:
 
 One, you can check out my [Patreon Account](https://www.patreon.com/digitalhigh), consider adding yourself to the list of regular supporters for Phlex. There is no minimum amount required, and you can cancel at any time. Plus, there are some pretty neat perks to be had with some donation levels.
 
+[![Donate](https://img.shields.io/badge/Donate-Patreon-green.svg)](https://www.patreon.com/digitalhigh)
+
 ### Paypal:
 
 If you just want to buy me a beer or toss me a few extra bucks - I've got a dedicated Paypal account for project donations, just click the link below.
 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JFPDAVB2WBJEC
-)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JFPDAVB2WBJEC)
