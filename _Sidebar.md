@@ -1,5 +1,6 @@
 ## Introduction
 #### [Meet Phlex](Introduction)
+#### [Gallery](Gallery)
 #### [Features](Features)
 #### [Notes/FAQ](Notes-FAQ)
 #### [Show Your Support](Support-Phlex)
