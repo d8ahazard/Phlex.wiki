@@ -14,5 +14,5 @@ One, you can check out my [Patreon Account](https://www.patreon.com/digitalhigh)
 
 Two, if you just want to buy me a beer or toss me a few extra bucks - I've got a dedicated Paypal account for project donations:
 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JFPDAVB2WBJEC
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JFPDAVB2WBJEC
 )
