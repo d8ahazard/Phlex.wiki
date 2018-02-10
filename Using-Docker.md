@@ -19,9 +19,9 @@ docker create --name=phlex \
 
 ## Parameters
 
-By default, Phlex is set to listen on ports 5666 and 5667 - these can be modified by editing the file /config/
+By default, Phlex is set to listen on ports 5666 and 5667 - these can be modified by editing the file `/config/`
 
-`The parameters are split into two halves, separated by a colon, the left hand side representing the host and the right the container side. 
+The parameters are split into two halves, separated by a colon, the left hand side representing the host and the right the container side. 
 
 
 * `-v /config` - Where Phlex should store its files
