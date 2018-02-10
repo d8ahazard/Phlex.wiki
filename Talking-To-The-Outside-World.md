@@ -23,7 +23,7 @@ Last, but not least, we need to create a way for Phlex to reach the outside worl
 
 Again, port forwarding can vary depending on the hardware you're using, but you should stil be able to find a guide that works for the majority of cases [here](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router).
 
-Following that guide, you want to make sure you have forwarded port 80 from the INBOUND connection to port 80 (non-docker) or port 5666 (docker) on the internal IP of the computer where Phlex is running. Also, your INBOUND port doesn't HAVE to be port 80 - it can be any free port of your choosing. If you've enabled SSH, then be sure to forward port 443 (non-docker) or port 5667 (docker) to 443 (or another port) on your incoming connection.
+Following that guide, you want to make sure you have forwarded port 80 from the INBOUND connection to port 80 (non-docker) or port 5666 (docker) on the internal IP of the computer where Phlex is running. Also, your INBOUND port doesn't HAVE to be port 80/5666 - it can be any free port of your choosing. If you've enabled HTTPS, then be sure to forward port 443 (non-docker) or port 5667 (docker) to 443 (or another port) on your incoming connection.
 
 FINALLY, put it all together.  In the Phlex web UI, you will want to go into Settings, and enter your public address and the INBOUND port you forwarded it to in the "public address" field.
 
