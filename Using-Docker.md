@@ -41,5 +41,7 @@ Find the web interface at `<your-ip>:5666`, set apps you wish to use with Phlex 
 
 * Shell access whilst the container is running: `docker exec -it phlex /bin/bash`
 * To monitor the logs of the container in realtime: `docker logs -f phlex`
-* container version number `docker inspect -f '{{ index .Config.Labels "build_version" }}' phlex`
-* image version number `docker inspect -f '{{ index .Config.Labels "build_version" }}' d8ahazard/phlex`
+* container version number:
+   * `docker inspect -f '{{ index .Config.Labels "build_version" }}' phlex`
+* image version number:
+   * `docker inspect -f '{{ index .Config.Labels "build_version" }}' d8ahazard/phlex`
