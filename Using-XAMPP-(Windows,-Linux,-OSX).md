@@ -25,7 +25,7 @@ Now, execute the command
 'git clone https://github.com/d8ahazard/Phlex.git .
 
 ##### From a zip
-Download the latest version of Phlex from [this URL](https://github.com/d8ahazard/Phlex/archive/master.zip).
+Download the latest version of Phlex from [this URL](https://github.com/d8ahazard/Phlex/archive/master.zip) (or [this URL](https://github.com/d8ahazard/Phlex/archive/beta.zip) for the beta.)
 Go into xampp/htdocs, and delete EVERYTHING.
 
 Open the Phlex-master.zip file you downloaded, open the subfolder called "Phlex-Master", and extract all of the files from that directory into xampp/htdocs.
