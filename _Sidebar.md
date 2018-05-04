@@ -11,6 +11,7 @@
 #### [Raspberry Pi](Using-Raspberry-Pi)
 ## Post-installation
 ### [Networking (Talking To The Outside World)](Talking-To-The-Outside-World)
+### [Enabling MySQL](Enabling-MySQL-Storage)
 ## Integrations
 ### [IFTTT](IFTTT)
 ### [Actions on Google](Actions-On-Google)
