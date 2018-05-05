@@ -1,20 +1,13 @@
-Setting up Couchpotato is fairly straightforward.
+Setting up a fetcher is fairly straightforward.
 
-Open up the Flex TV Web UI and go to the "Fetchers" section. 
+Open up the Flex TV Web UI and go settings. Select the section corresponding to the fetcher type. 
 
 Click the "Enable" button to expand the input fields.
 
-Fill in the IP and Port fields with the information used to access your couchpotato server. The default couchpotato port is 5050. If you're using ports 80 or 443, (default http/https ports) specify so.
+Fill in the URI fields with the information used to access your fetcher. If the path is (http://your.server:5050/appname), enter it as such.
 
-Optionally, if you have a sub-path (http://your.server.here:5050/couchpotato), specify that in the path field.
+Enter the API Key for your application. This is usually found somewhere in the settings menu for that app.
 
-Last, put in your API Key. This can be found in the Couchpotato UI under settings -> General. Click the "advanced" button in the top-right, and then copy your API key and paste it into Phlex.
+Once the URI and Token fields have been filled in, Flex TV will attempt to retrieve stored quality profiles for your fetcher and populate them in the UI. Pressing the "Test" button will also trigger this action.
 
-Once the IP, Port, and Key/Token fields have been filled in, Phlex will attempt to retrieve stored quality profiles for your fetcher and populate them in the UI.
-
-
-If you want to receive notifications on your cast device once a download is completed or started, you can set that up as well!
-
-Go into Couchpotato -> Settings -> Notifications. Enable the "webhooks" button.
-
-Go back to the Flex TV UI, and click the clipboard icon in the Fetchers section. This will copy the webhook URL to your clipboard. Go back over to couchpotato and paste the URL into the Webhook URL field. Click Test. You should hear a notification played to any statically defined cast devices you have. (This is WIP, mileage may vary)
+Once the profile list section is populated, select a profile, and you're ready to go!
