@@ -12,6 +12,7 @@
 ## Post-installation
 ### [Networking (Talking To The Outside World)](Talking-To-The-Outside-World)
 ### [Enabling MySQL](Enabling-MySQL-Storage)
+### [Installing The Cast Plugin](Install-Cast-Plugin)
 ## Integrations
 ### [IFTTT](IFTTT)
 ### [Actions on Google](Actions-On-Google)
