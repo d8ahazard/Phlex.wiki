@@ -17,10 +17,7 @@
 ### [IFTTT](IFTTT)
 ### [Actions on Google](Actions-On-Google)
 ### [Alexa](Alexa)
-### [Couchpotato](Couchpotato)
-### [Radarr](Radarr)
-### [Sickbeard/Sickrage](Sickbeard/Sickrage)
-### [Sonarr](Sonarr)
+### [Fetchers (Downloading Stuff)](Couchpotato)
 ## Phlex Settings
 #### [Phlex Settings](Phlex-Settings)
 #### [Plex Settings (Not to be confused with Phlex Settings)](Plex-Settings)
