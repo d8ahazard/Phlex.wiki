@@ -18,7 +18,7 @@
 ### [Actions on Google](Actions-On-Google)
 ### [Alexa](Alexa)
 ### [Fetchers (Downloading Stuff)](Couchpotato)
-## Phlex Settings
+## Flex TV Settings
 #### [Flex TV Settings](Phlex-Settings)
 #### [Plex Settings (Not to be confused with Phlex Settings)](Plex-Settings)
 #### [Devices](Static-Devices)
