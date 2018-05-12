@@ -1,5 +1,5 @@
 ## Introduction
-#### [Meet Phlex](Introduction)
+#### [Meet Flex TV](Introduction)
 #### [Gallery](Gallery)
 #### [Features](Features)
 #### [Notes/FAQ](Notes-FAQ)
@@ -19,7 +19,7 @@
 ### [Alexa](Alexa)
 ### [Fetchers (Downloading Stuff)](Couchpotato)
 ## Phlex Settings
-#### [Phlex Settings](Phlex-Settings)
+#### [Flex TV Settings](Phlex-Settings)
 #### [Plex Settings (Not to be confused with Phlex Settings)](Plex-Settings)
 #### [Devices](Static-Devices)
 #### [Fetchers](Fetchers)
