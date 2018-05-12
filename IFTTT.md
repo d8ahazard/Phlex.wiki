@@ -23,8 +23,6 @@
 
        http://{YOUR_SERVER_ADDRESS}/Phlex/api.php?**say**&apiToken=asdfaksdfjasae670a877d1a1e5931f5cbf326c&command={{TextField}}
 
-12a. The "say" paramater tells Phlex to parse the command with API.ai, giving your greater flexibility over your commands.  If you wish to use the "legacy" paramaters, you can replace 'say' with either 'play','control', or 'fetch' to create specific commands for those triggers.
+12a. If you want to create multiple shortcuts for different actions (play, fetch), you can append that word to the "&command" parameter, and use it as the trigger in your recipe. So, for "play", you would make it 'when I say' - 'play $', and then the URL param would be &command=play+{{TextField}} to download, you could use command=download+{{TextField}}, etc. 
 
 13. Click "Create Action", test it out.
-
-13b. Repeat for a download and "control playback" command if you chose to use legacy commands.
