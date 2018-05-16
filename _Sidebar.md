@@ -2,6 +2,7 @@
 #### [Meet Flex TV](Introduction)
 #### [Gallery](Gallery)
 #### [Features](Features)
+#### [Possible Commands](Commands)
 #### [Notes/FAQ](Notes-FAQ)
 #### [Show Your Support](Support-Phlex)
 #### [Asking For Help](Phlex-Support)
