@@ -15,12 +15,4 @@ Like Phlex? Check out the [support](Support-Phlex) section and show your appreci
 " target="_blank"><img src="http://img.youtube.com/vi/FZBlNwBocAc/0.jpg"
 alt="Phlex Demo #2" width="480" height="360" border="10" /></a>
 
-![](https://imgur.com/tzI0jMm)
-
-![](https://imgur.com/248eK0t)
-
-![](https://imgur.com/qLGpGAq)
-
-![](https://imgur.com/ZvpGysZ)
-
-![](https://imgur.com/NazAWqH)
+[Imgur](https://i.imgur.com/NazAWqH.png)
