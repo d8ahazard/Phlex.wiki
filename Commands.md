@@ -60,9 +60,9 @@ _**or**_
 "When is Grey's Anatomy on?"  
 "What new shows are in the library?"  
 
-**Help:**
-"What are your commands?"
-"Help!"
+**Help:**  
+"What are your commands?"  
+"Help!"  
 
 ## Other
 
