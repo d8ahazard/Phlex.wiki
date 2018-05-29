@@ -3,6 +3,17 @@ Flex TV Supports a LOT of commands. I mean a LOT. So many, that it's honestly a 
 Below is my best attempt at recording what it can do, and some of the possible ways of saying things:
 
 ***
+## General Usage
+
+To get your Google Home device to talk to Flex, you need to ask your Google assistant to talk to Phlex. 
+
+**Starting Flex TV:**  
+"Okay Google, talk to Flex TV"  
+_**or**_   
+"Hey Google, talk to Flex TV"  
+
+
+
 
 ## Playback Commands
 
@@ -11,7 +22,7 @@ Below is my best attempt at recording what it can do, and some of the possible w
 "Play Batman Begins"  
 "Play Batman Begins from 30 minutes and 40 seconds"  
 "Play Batman Begins on the Living Room TV"  
-"Play Batman begins in the Living Room"  
+"Play Batman Begins in the Living Room"  
 
 **Play a show:**  
 "Play The Expanse"  
@@ -19,13 +30,14 @@ Below is my best attempt at recording what it can do, and some of the possible w
 "Play Season 2 Episode 4 of The Expanse"  
 
 **Playing Music:**  
-"I want to listen to Coldplay"  
-"I want to hear Coldplay"  
+"I want to listen to Count Basie"  
+"I want to hear Chet Baker"  
 "I feel like listening to John Coltrane"  
 "Listen to Art Blakey"
 
 **Playback Controls:**  
-"Pause."  
+"Pause." 
+
 
 **Miscellaneous:**  
 "Play a Movie featuring Harrison Ford"  
@@ -39,3 +51,40 @@ Below is my best attempt at recording what it can do, and some of the possible w
 "Pirate The Godfather"   
 "Snag The Godfather"   
  
+## Query Commands
+
+**Info Requests:**  
+"What's on the TV?"  
+"What's Playing?"  
+"What new movies do I have?"  
+"When is Grey's Anatomy on?"  
+"What new shows are in the library?"  
+
+**Help:**
+"What are your commands?"
+"Help!"
+
+## Other
+
+**Confirmation:**  
+"Exactly."   
+"Confirm"  
+"That's Correct"  
+"Yes"  
+"Do it"  
+"I agree"  
+"Of course"  
+"Sounds Good"  
+"Sure"  
+"okay"   
+
+**Denial:**    
+"Not Interested"  
+"Definitely Not"  
+"I don't want that"  
+"Don't do it"  
+"I disagree"  
+"Not really"  
+"No"  
+"Thanks, but no"  
+"I don't think so"   
