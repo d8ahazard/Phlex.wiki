@@ -19,16 +19,18 @@ Below is my best attempt at recording what it can do, and some of the possible w
 "Play Season 2 Episode 4 of The Expanse"  
 
 **Playing Music**  
-"I want to listen to..."  
-"I want to hear..."  
-"I feel like listening to..."  
-"Listen to..."
+"I want to listen to Coldplay"  
+"I want to hear Coldplay"  
+"I feel like listening to John Coltrane"  
+"Listen to Art Blakey"
 
 **Playback Controls:**  
 "Pause."  
 
 **Miscellaneous:**  
 "Play a Movie featuring Harrison Ford"  
+"Play a random movie"
+
 
 **Fetching Media**    
 "Grab The Godfather"  
