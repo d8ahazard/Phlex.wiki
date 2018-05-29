@@ -18,7 +18,7 @@ Below is my best attempt at recording what it can do, and some of the possible w
 "Play the latest episode of The Expanse"  
 "Play Season 2 Episode 4 of The Expanse"  
 
-**Playing Music**  
+**Playing Music:**  
 "I want to listen to Coldplay"  
 "I want to hear Coldplay"  
 "I feel like listening to John Coltrane"  
@@ -33,7 +33,7 @@ Below is my best attempt at recording what it can do, and some of the possible w
 
 ## Fetching Commands
 
-**Auto Download**  
+**Auto Download: <sub>_requires a scraper like Radarr or Sonarr_</sub>**  
 "Grab The Godfather"  
 "Download The Godfather"  
 "Pirate The Godfather"   
