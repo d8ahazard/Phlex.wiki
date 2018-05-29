@@ -22,7 +22,7 @@ Below is my best attempt at recording what it can do, and some of the possible w
 "I want to listen to..."  
 "I want to hear..."  
 "I feel like listening to..."  
-"Listen to
+"Listen to..."
 
 **Playback Controls:**  
 "Pause."  
