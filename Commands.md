@@ -31,8 +31,9 @@ Below is my best attempt at recording what it can do, and some of the possible w
 "Play a Movie featuring Harrison Ford"  
 "Play a random movie"
 
+## Fetching Commands
 
-**Fetching Media**    
+**Auto Download**  
 "Grab The Godfather"  
 "Download The Godfather"  
 "Pirate The Godfather"   
