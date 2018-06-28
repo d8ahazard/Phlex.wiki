@@ -27,16 +27,24 @@ _**or**_
 **Play a show:**  
 "Play The Expanse"  
 "Play the latest episode of The Expanse"  
-"Play Season 2 Episode 4 of The Expanse"  
+"Play Season 2 Episode 4 of The Expanse"
+"Play a random episode of The Expanse"
 
 **Playing Music:**  
 "I want to listen to Count Basie"  
 "I want to hear Chet Baker"  
 "I feel like listening to John Coltrane"  
 "Listen to Art Blakey"
+"Play While My Guitar Gently Weeps"
+"Play While My Guitar Gently Weeps by Peter Frampton"
+"Play If Heaven and Hell decide that they both are satisfied" - (LYRIC SEARCH)
 
 **Playback Controls:**  
-"Pause." 
+"Pause."
+"Stop"
+"Resume"
+"Set the volume to fifty percent"
+"Turn it up"
 
 
 **Miscellaneous:**  
@@ -58,7 +66,9 @@ _**or**_
 "What's Playing?"  
 "What new movies do I have?"  
 "When is Grey's Anatomy on?"  
-"What new shows are in the library?"  
+"What new shows are in the library?"
+"What's on deck?"
+"What's on TV Tomorrow?" - Requires a TV Scraper or DVR for schedule data
 
 **Help:**  
 "What are your commands?"  
