@@ -1,4 +1,4 @@
-## Welcome to Phlex
+## Welcome to the home of Flex TV
 
 Hello there, thanks for stopping by. 
 
