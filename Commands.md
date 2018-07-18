@@ -11,7 +11,9 @@ To get your Google Home device to talk to Flex, you need to ask your Google assi
 "Okay Google, talk to Flex TV"  
 _**or**_   
 "Hey Google, talk to Flex TV"  
-
+_**or**_   
+You can directly pass a command to Flex TV with   
+"Hey Google, tell Flex TV to ... _**Command**_"  
 
 
 
@@ -27,16 +29,16 @@ _**or**_
 **Play a show:**  
 "Play The Expanse"  
 "Play the latest episode of The Expanse"  
-"Play Season 2 Episode 4 of The Expanse"
+"Play Season 2 Episode 4 of The Expanse"  
 "Play a random episode of The Expanse"
 
 **Playing Music:**  
 "I want to listen to Count Basie"  
 "I want to hear Chet Baker"  
 "I feel like listening to John Coltrane"  
-"Listen to Art Blakey"
-"Play While My Guitar Gently Weeps"
-"Play While My Guitar Gently Weeps by Peter Frampton"
+"Listen to Art Blakey"  
+"Play While My Guitar Gently Weeps"  
+"Play While My Guitar Gently Weeps by Peter Frampton"  
 "Play If Heaven and Hell decide that they both are satisfied" - (LYRIC SEARCH)
 
 **Playback Controls:**  
