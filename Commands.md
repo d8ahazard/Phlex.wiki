@@ -42,10 +42,10 @@ You can directly pass a command to Flex TV with
 "Play If Heaven and Hell decide that they both are satisfied" - (LYRIC SEARCH)
 
 **Playback Controls:**  
-"Pause."
-"Stop"
-"Resume"
-"Set the volume to fifty percent"
+"Pause."  
+"Stop"  
+"Resume"  
+"Set the volume to fifty percent"  
 "Turn it up"
 
 
@@ -68,8 +68,8 @@ You can directly pass a command to Flex TV with
 "What's Playing?"  
 "What new movies do I have?"  
 "When is Grey's Anatomy on?"  
-"What new shows are in the library?"
-"What's on deck?"
+"What new shows are in the library?"  
+"What's on deck?"  
 "What's on TV Tomorrow?" - Requires a TV Scraper or DVR for schedule data
 
 **Help:**  
@@ -88,7 +88,7 @@ You can directly pass a command to Flex TV with
 "Of course"  
 "Sounds Good"  
 "Sure"  
-"okay"   
+"Okay"   
 
 **Denial:**    
 "Not Interested"  
