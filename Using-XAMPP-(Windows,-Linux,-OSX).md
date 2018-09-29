@@ -21,11 +21,13 @@ Either option will work, but note that if you do not use git, Phlex will not hav
 
 ##### Using Git
 Assuming you have already installed git, open a git shell and navigate to the xampp/htdocs folder, and delete EVERYTHING currently in there. We don't need or want it.
-Now, execute the command 
-'git clone https://github.com/d8ahazard/Phlex.git .
+Now, execute the command
+
+`git clone https://github.com/d8ahazard/Phlex.git`
 
 ##### From a zip
-Download the latest version of Phlex from [this URL](https://github.com/d8ahazard/Phlex/archive/master.zip) (or [this URL](https://github.com/d8ahazard/Phlex/archive/beta.zip) for the beta.)
+Download the latest [stable](https://github.com/d8ahazard/Phlex/archive/master.zip) version of Phlex or the [beta](https://github.com/d8ahazard/Phlex/archive/beta.zip).
+
 Go into xampp/htdocs, and delete EVERYTHING.
 
 Open the Phlex-master.zip file you downloaded, open the subfolder called "Phlex-Master", and extract all of the files from that directory into xampp/htdocs.
@@ -34,7 +36,7 @@ When done, xampp/htdocs should contain api.php, log.php, util.php - as well as f
 
 ### Logging in
 
-That should be it.  You can now restart the apache service for your webserver, and browse to your Phlex installation at 'http://yourserveraddress:80'.
+That should be it.  You can now restart the apache service for your webserver, and browse to your Phlex installation at http://yourserveraddress:80
 
 To log in, enter your **Plex** username and password.
 
