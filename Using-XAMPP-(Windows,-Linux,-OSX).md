@@ -43,7 +43,17 @@ To log in, enter your **Plex** username and password.
 
 ### Existing Webservers, Miscellaneous Notes
 
-If you are running Phlex on an existing webserver, Phlex requires PHP version 7.0 and up.  
+If you are running Phlex on an existing webserver, Phlex requires PHP version 7.0 and up.
+You also will need to install php-xml and php-curl. In Debian/Ubuntu that means
+```
+sudo apt-get install php7.0-xml php7.0-curl
+```
 
 Phlex will also require r/w access to the root of the /Phlex directory for configuration and logging purposes.
+```
+sudo chown -R var-www /var/www/Phlex
+```
+
+For whatever port(s) you choose to host Phlex on, make sure to listen to them in /etc/apache2/ports.conf. Certbot is highly recommended to enable SSL for your site.
+
 You will also need the CURL and openSSL extensions enabled, and sockets if you have any Cast devices. If you're not using Xampp, you may also need to enable the xml module.
