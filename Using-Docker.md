@@ -7,7 +7,7 @@ There is a [docker image](https://hub.docker.com/r/digitalhigh/phlex) available.
 
 ```
 docker create --name=phlex \
-  -p 5666:5666 -p 5667:5667 \
+  -p 5666:80 -p 5667:443 \
   -v /configpath:/config \
   -e HTTPPORT=5666 \
   -e HTTPSPORT=5667 \
