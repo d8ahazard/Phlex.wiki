@@ -3,7 +3,7 @@
 #### Download and Install Xampp
 XAMPP is a free, cross-platform web server package, and can be found here: 
 
-[Windows](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
+[Windows](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 
 [Linux](https://www.apachefriends.org/xampp-files/7.1.12/xampp-linux-x64-7.1.12-0-installer.run)
 
